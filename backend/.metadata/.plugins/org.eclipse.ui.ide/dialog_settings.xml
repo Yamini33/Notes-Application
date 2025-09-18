@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-10_spring\hackerrank-assessment-10_spring\spring_debugging_patient_health_records"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-10_spring\hackerrank-assessment-10_spring\spring_custom_request_validator"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-10_spring\hackerrank-assessment-10_spring\spring_music_track_api"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-10_spring\hackerrank-assessment-10_spring\spring_playlist_management"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-10_spring\hackerrank-assessment-10_spring\spring_music_streaming"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\TraderPlatform (1)\TraderPlatform"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\springboot-uploader\springboot-uploader"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\springboot-trial-product\springboot-trial-product"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-7\hackerrank-assessment-7\Spring_MusicTrack"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-6\hackerrank-assessment-6\spring-2"/>
+			<item value="C:\Users\challagundla.yamini\Downloads\hackerrank-assessment-6\hackerrank-assessment-6\spring-1"/>
+			<item value="C:\Users\challagundla.yamini\library-management-system\backend\library-management"/>
+			<item value="C:\Users\challagundla.yamini\project_final\backend\mini_project"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="249"/>
+			<item key="DIALOG_Y_ORIGIN" value="8"/>
+			<item key="DIALOG_WIDTH" value="885"/>
+			<item key="DIALOG_HEIGHT" value="629"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

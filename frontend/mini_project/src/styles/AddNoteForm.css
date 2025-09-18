@@ -1,0 +1,56 @@
+.addnote-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f9;
+}
+ 
+.addnote-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 500px;
+}
+ 
+.addnote-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+ 
+.addnote-card form {
+  display: flex;
+  flex-direction: column;
+}
+ 
+.addnote-card input,
+.addnote-card textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+ 
+.addnote-card textarea {
+  resize: none;
+  height: 120px;
+}
+ 
+.addnote-card button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #4facfe;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+ 
+.addnote-card button:hover {
+  background: #3b8ce7;
+}

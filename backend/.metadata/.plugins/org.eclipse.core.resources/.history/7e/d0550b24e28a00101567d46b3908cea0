@@ -1,0 +1,7 @@
+package com.js.practice.repository;
+import org.springframework.stereotype.Repository;
+import com.js.practice.model.*;
+@Repository
+public class StockTradeRepository extends JpaRepository<StockTrade, Integer> {
+
+}

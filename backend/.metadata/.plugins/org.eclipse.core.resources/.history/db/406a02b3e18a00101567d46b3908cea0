@@ -1,0 +1,5 @@
+package com.js.practice.repository;
+
+public class StockTradeRepository {
+
+}

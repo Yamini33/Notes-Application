@@ -1,0 +1,103 @@
+/* Make sure the root and body take full width and height */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+ 
+/* Each section should stretch full width */
+section {
+  width: 100%;             /* full width */
+  min-height: 100vh;       /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+  box-sizing: border-box;  /* include padding in width */
+}
+ 
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+ 
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, #034580 0%, #086166 100%);
+  color: white;
+}
+ 
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+ 
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+ 
+.hero button {
+  margin: 10px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #4facfe;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+ 
+.hero button:hover {
+  background-color: #f0f0f0;
+}
+ 
+/* About section */
+.about {
+  background: #f9f9f9;
+  color: #333;
+  width: 100%;
+}
+ 
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+ 
+/* Features section */
+.features {
+  background: #fff;
+  color: #333;
+  width: 100%;
+}
+ 
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+ 
+.features ul {
+  list-style: none;
+  padding: 0;
+}
+ 
+.features li {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+ 
+/* Footer */
+.footer {
+  background: #222;
+  color: #ddd;
+  padding: 20px;
+  width: 100%;
+}
+ 
+.footer p {
+  font-size: 0.9rem;
+}

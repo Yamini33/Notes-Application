@@ -1,0 +1,18 @@
+package com.js.practice.model;
+
+@Entity
+public class StockTrade {
+
+ @Id
+ @GeneratedValue(strategy = GenerationType.AUTO)
+ private Integer id;
+ private String type;
+ private Integer userId;
+ private String symbol;
+ private Integer shares;
+ private Integer price;
+ private Long timestamp;
+
+ public StockTrade() {
+ }
+}

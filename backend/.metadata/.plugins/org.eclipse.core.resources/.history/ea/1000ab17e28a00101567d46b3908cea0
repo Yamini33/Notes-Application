@@ -1,0 +1,6 @@
+package com.js.practice.repository;
+import com.js.practice.model.*;
+
+public class StockTradeRepository extends JpaRepository<StockTrade, Integer> {
+
+}

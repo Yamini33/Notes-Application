@@ -1,0 +1,60 @@
+package com.hackerrank.api.controller;
+
+import com.hackerrank.api.exception.BadRequestException;
+import com.hackerrank.api.model.Patient;
+import com.hackerrank.api.service.PatientService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/patient")
+public class PatientController {
+  private final PatientService patientService;
+
+  @Autowired
+  public PatientController(PatientService patientService) {
+    this.patientService = patientService;
+  }
+
+  @GetMapping
+  @ResponseStatus(HttpStatus.OK)
+  public List<Patient> getAllPatient() {
+    return patientService.getAllPatient();
+  }
+
+  @PostMapping
+  
+  public ResponseEntity<Patient> createPatient(@RequestBody Patient patient) {
+	  if(patient.getId() != null)
+		  return ResponseEntity.status(400).build();
+    return ResponseEntity.status(201).body(patientService.createNewPatient(patient));
+  }
+
+  @GetMapping("/{id}")
+  public ResponseEntity<Patient> getPatientById(@PathVariable Long id) {
+      if (id < 1) {
+          return ResponseEntity.status(HttpStatus.BAD_REQUEST).build();
+      }
+
+      try {
+          Patient curr = patientService.getPatientById(id);
+          if (curr != null) {
+              return ResponseEntity.ok(curr);
+          } else {
+              return ResponseEntity.status(HttpStatus.NOT_FOUND).build();
+          }
+      } catch (BadRequestException e) {
+          return ResponseEntity.status(HttpStatus.NOT_FOUND).build();
+      }
+  }
+
+  @GetMapping("/invalid")
+  public ResponseEntity<?> inValid(){
+	  return ResponseEntity.status(400).build();
+  }
+  
+}

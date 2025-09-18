@@ -1,0 +1,36 @@
+package com.hackerrank.sample.dto;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+public class SortedProducts {
+	
+
+	
+
+
+	
+
+
+
+	public String getPrice() {
+		return price;
+	}
+
+	public void setPrice(String price) {
+		this.price = price;
+	}
+	
+	public String getBarCode() {
+		return BarCode;
+	}
+
+	public void setBarCode(String barCode) {
+		BarCode = barCode;
+	}
+
+	private String BarCode;
+	
+	public FilteredProducts(String a) {
+		BarCode=a;
+	}
+}

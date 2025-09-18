@@ -1,0 +1,5 @@
+package com.js.practice.model;
+
+public class StockTrade {
+
+}
